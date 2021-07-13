@@ -30,5 +30,3 @@ Input translator is the first layer that the user is interacting with. Suppose t
 
 Dylan will write code for rules, Haoran will write the generator
 
-![Diagramming generator pseudocode](https://imgur.com/a/3J86mX6.jpg)
-
